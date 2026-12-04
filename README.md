@@ -1,5 +1,7 @@
 # Consumables Sales Forecast and Pipeline Dashboard
 
+![What is a deal worth today? Weight each deal by its probability of closing to estimate pipeline value. deal: D1   ·   weighted value: 1200.0](assets/project-illustration.jpg)
+
 **Portfolio project #31**  
 **Target roles:** Sales  
 **Suggested stack:** Python, Power BI, Excel
