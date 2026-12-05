@@ -1,0 +1,33 @@
+{
+  "metrics": {
+    "MAPE %": 18.89,
+    "Weighted pipeline": 1800.0,
+    "Periods scored": 3
+  },
+  "rows": [
+    {
+      "period": 1,
+      "stage": "qualified",
+      "actual": 120,
+      "forecast": 100,
+      "ape_pct": 16.67,
+      "weighted_pipeline": 400.0
+    },
+    {
+      "period": 2,
+      "stage": "proposal",
+      "actual": 100,
+      "forecast": 120,
+      "ape_pct": 20.0,
+      "weighted_pipeline": 900.0
+    },
+    {
+      "period": 3,
+      "stage": "won",
+      "actual": 125,
+      "forecast": 100,
+      "ape_pct": 20.0,
+      "weighted_pipeline": 500.0
+    }
+  ]
+}

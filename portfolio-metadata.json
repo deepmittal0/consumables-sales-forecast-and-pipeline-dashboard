@@ -1,0 +1,14 @@
+{
+  "description": "Weights sales opportunities by their probability of closing to estimate the value of a consumables pipeline.",
+  "topics": [
+    "sales-forecasting",
+    "pipeline-analysis",
+    "excel",
+    "demand-planning",
+    "python",
+    "sql",
+    "portfolio-project"
+  ],
+  "social_preview": "assets/social-preview.png",
+  "source_revision": "d87c40dae4552324bc94643ac10c103469baecaf"
+}
